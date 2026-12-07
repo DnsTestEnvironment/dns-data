@@ -14,6 +14,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,,,77.89
 2025/1,Prozent,Alle leitungsgebundenen Technologien,,,79.0
 2025/2,Prozent,Alle leitungsgebundenen Technologien,,,80.76
+2026/1,Prozent,Alle leitungsgebundenen Technologien,,,81.98
 2015,Prozent,Reine Glasfasernetze (FTTB/H),,,6.7
 2016,Prozent,Reine Glasfasernetze (FTTB/H),,,7.1
 2017,Prozent,Reine Glasfasernetze (FTTB/H),,,8.0
@@ -32,6 +33,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),,,39.79
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),,,42.85
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),,,48.91
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),,,52.11
 2018/2,Prozent,Hybrid Fiber Coax (HFC),,,23.66
 2019/1,Prozent,Hybrid Fiber Coax (HFC),,,29.28
 2019/2,Prozent,Hybrid Fiber Coax (HFC),,,37.83
@@ -47,6 +49,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),,,62.41
 2025/1,Prozent,Hybrid Fiber Coax (HFC),,,62.14
 2025/2,Prozent,Hybrid Fiber Coax (HFC),,,61.69
+2026/1,Prozent,Hybrid Fiber Coax (HFC),,,61.8
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,69.65
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,71.48
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,71.85
@@ -55,6 +58,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,75.93
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,76.63
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,78.16
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Baden-Württemberg,code08,79.41
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,65.66
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,66.47
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,67.9
@@ -63,6 +67,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,71.96
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,72.92
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,74.59
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Bayern,code09,75.57
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,96.64
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,98.97
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,99.3
@@ -71,6 +76,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,95.45
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,95.73
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,95.88
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Berlin,code11,96.61
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,49.48
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,47.77
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,57.0
@@ -79,6 +85,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,64.0
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,61.27
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,65.46
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Brandenburg,code12,69.21
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,92.36
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,92.81
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,94.5
@@ -87,6 +94,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,97.37
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,97.6
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,97.92
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Bremen,code04,97.53
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,98.15
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,93.77
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,94.9
@@ -95,6 +103,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,96.85
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,96.82
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,97.03
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Hamburg,code02,96.32
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,66.45
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,68.15
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,70.9
@@ -103,6 +112,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,75.92
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,78.85
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,82.1
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Hessen,code06,83.8
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,56.66
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,58.4
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,62.8
@@ -111,6 +121,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,71.56
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,73.72
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,75.87
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Mecklenburg-Vorpommern,code13,78.18
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,74.59
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,78.22
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,81.4
@@ -119,6 +130,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,86.27
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,88.18
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,89.41
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Niedersachsen,code03,89.79
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,73.06
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,76.94
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,79.9
@@ -127,6 +139,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,82.75
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,83.54
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,85.18
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Nordrhein-Westfalen,code05,86.7
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,58.24
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,62.14
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,65.71
@@ -135,6 +148,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,74.14
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,76.46
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,80.82
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Rheinland-Pfalz,code07,81.13
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,59.87
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,60.76
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,62.91
@@ -143,6 +157,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,70.15
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,73.82
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,77.02
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Saarland,code10,78.5
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,43.78
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,51.36
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,61.21
@@ -151,6 +166,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,65.24
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,66.07
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,67.02
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen,code14,69.02
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,33.82
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,37.85
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,48.87
@@ -159,6 +175,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,62.83
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,63.91
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,65.37
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Sachsen-Anhalt,code15,65.09
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,85.08
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,86.75
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,88.66
@@ -167,6 +184,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,91.56
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,93.02
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,93.57
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Schleswig-Holstein,code01,95.28
 2022/1,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,39.9
 2022/2,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,41.39
 2023/1,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,46.44
@@ -175,6 +193,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,55.7
 2025/1,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,56.98
 2025/2,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,58.87
+2026/1,Prozent,Alle leitungsgebundenen Technologien,Thüringen,code16,61.48
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,10.94
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,19.99
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,18.3
@@ -183,6 +202,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,27.16
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,29.77
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,35.48
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Baden-Württemberg,code08,38.74
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,18.99
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,21.57
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,24.36
@@ -191,6 +211,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,34.12
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,35.86
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,39.98
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Bayern,code09,41.97
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,11.62
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,15.72
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,19.77
@@ -199,6 +220,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,40.53
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,44.57
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,52.77
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Berlin,code11,65.99
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,27.52
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,24.61
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,36.7
@@ -207,6 +229,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,47.22
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,39.52
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,46.24
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Brandenburg,code12,50.87
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,9.79
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,16.6
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,25.22
@@ -215,6 +238,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,61.92
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,68.55
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,86.05
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Bremen,code04,69.25
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,44.22
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,52.38
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,64.8
@@ -223,6 +247,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,76.54
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,77.04
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,80.02
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Hamburg,code02,72.56
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,12.25
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,16.17
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,21.13
@@ -231,6 +256,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,31.94
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,38.0
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,47.67
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Hessen,code06,53.03
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,25.48
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,27.64
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,34.19
@@ -239,6 +265,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,49.18
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,42.41
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,49.36
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Mecklenburg-Vorpommern,code13,56.85
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,30.18
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,41.36
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,48.49
@@ -247,6 +274,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,63.38
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,68.78
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,72.27
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Niedersachsen,code03,72.43
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,18.36
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,22.45
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,29.59
@@ -255,6 +283,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,38.96
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,43.06
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,50.28
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Nordrhein-Westfalen,code05,53.96
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,7.54
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,11.64
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,17.4
@@ -263,6 +292,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,30.85
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,36.96
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,47.1
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Rheinland-Pfalz,code07,47.8
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,4.23
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,6.24
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,9.24
@@ -271,6 +301,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,20.36
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,28.06
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,37.17
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Saarland,code10,39.29
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,12.45
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,18.35
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,23.4
@@ -279,6 +310,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,30.95
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,32.25
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,36.76
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen,code14,43.55
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,12.62
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,16.41
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,23.2
@@ -287,6 +319,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,43.49
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,45.53
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,48.74
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Sachsen-Anhalt,code15,48.43
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,41.35
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,46.66
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,55.26
@@ -295,6 +328,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,67.32
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,71.69
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,74.45
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Schleswig-Holstein,code01,76.96
 2022/1,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,5.72
 2022/2,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,7.79
 2023/1,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,9.39
@@ -303,6 +337,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,19.87
 2025/1,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,22.51
 2025/2,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,26.48
+2026/1,Prozent,Reine Glasfasernetze (FTTB/H),Thüringen,code16,33.6
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,63.77
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,64.3
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,65.31
@@ -311,6 +346,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,65.8
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,65.09
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,64.63
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Baden-Württemberg,code08,64.76
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,58.7
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,59.42
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,59.3
@@ -319,6 +355,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,60.12
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,59.68
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,59.05
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Bayern,code09,58.91
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,88.62
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,88.73
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,90.6
@@ -327,6 +364,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,89.57
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,89.5
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,88.74
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Berlin,code11,88.49
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,32.53
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,33.38
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,35.22
@@ -335,6 +373,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,36.08
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,37.06
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,36.92
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Brandenburg,code12,38.75
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,91.56
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,91.56
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,92.94
@@ -343,6 +382,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,93.16
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,93.2
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,92.97
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Bremen,code04,92.97
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,88.24
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,88.37
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,86.67
@@ -351,6 +391,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,87.55
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,87.3
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,87.04
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Hamburg,code02,86.9
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,56.13
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,59.66
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,60.58
@@ -359,6 +400,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,61.15
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,60.98
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,60.71
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Hessen,code06,60.59
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,41.05
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,42.55
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,44.69
@@ -367,6 +409,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,45.48
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,47.29
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,47.07
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Mecklenburg-Vorpommern,code13,44.21
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.18
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.51
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.79
@@ -375,6 +418,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.77
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.3
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,61.93
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Niedersachsen,code03,62.06
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,63.98
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,66.76
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,67.44
@@ -383,6 +427,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,67.71
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,67.5
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,67.18
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Nordrhein-Westfalen,code05,67.39
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,54.47
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,54.5
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,55.72
@@ -391,6 +436,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,57.45
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,56.89
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,56.18
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Rheinland-Pfalz,code07,57.25
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,57.92
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,58.98
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,59.83
@@ -399,6 +445,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,60.92
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,60.72
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,60.26
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Saarland,code10,60.39
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,33.79
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,40.47
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,46.37
@@ -407,6 +454,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,46.89
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,46.71
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,45.85
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen,code14,47.0
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,23.66
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,23.88
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,36.67
@@ -415,6 +463,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,37.61
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,37.9
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,37.99
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Sachsen-Anhalt,code15,37.43
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,66.61
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,66.59
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,66.7
@@ -423,6 +472,7 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,66.17
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,65.71
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,65.29
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Schleswig-Holstein,code01,65.18
 2022/1,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,35.41
 2022/2,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,35.11
 2023/1,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,38.94
@@ -431,3 +481,4 @@ Year,Units,Zeitreihe,Bundesland,GeoCode,Value
 2024/2,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,40.64
 2025/1,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,39.82
 2025/2,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,39.34
+2026/1,Prozent,Hybrid Fiber Coax (HFC),Thüringen,code16,38.82

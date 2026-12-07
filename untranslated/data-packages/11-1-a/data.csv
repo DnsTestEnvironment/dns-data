@@ -28,6 +28,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,r,,,,,49.0
 2023,hectares per day,moving four-year average,|,,,,,51.0
 2024,hectares per day,moving four-year average,,,,,,50.0
+2025,hectares per day,moving four-year average,,,,,,48.0
 2030,hectares per day,moving four-year average,…,,,,,
 1996,hectares per day,moving four-year average,,transport area,,,,24.0
 1997,hectares per day,moving four-year average,,transport area,,,,21.0
@@ -58,6 +59,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,r,transport area,,,,1.0
 2023,hectares per day,moving four-year average,|,transport area,,,,1.0
 2024,hectares per day,moving four-year average,0,transport area,,,,0.0
+2025,hectares per day,moving four-year average,,transport area,,,,-1.0
 2030,hectares per day,moving four-year average,…,transport area,,,,
 1996,hectares per day,moving four-year average,,"recreation area, cemetery",,,,9.0
 1997,hectares per day,moving four-year average,,"recreation area, cemetery",,,,20.0
@@ -88,6 +90,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,r,"recreation area, cemetery",,,,11.0
 2023,hectares per day,moving four-year average,|,"recreation area, cemetery",,,,13.0
 2024,hectares per day,moving four-year average,,"recreation area, cemetery",,,,14.0
+2025,hectares per day,moving four-year average,,"recreation area, cemetery",,,,11.0
 2030,hectares per day,moving four-year average,…,"recreation area, cemetery",,,,
 1996,hectares per day,moving four-year average,,settlement area (built on),,,,87.0
 1997,hectares per day,moving four-year average,,settlement area (built on),,,,83.0
@@ -118,6 +121,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,r,settlement area (built on),,,,37.0
 2023,hectares per day,moving four-year average,|,settlement area (built on),,,,38.0
 2024,hectares per day,moving four-year average,,settlement area (built on),,,,36.0
+2025,hectares per day,moving four-year average,,settlement area (built on),,,,37.0
 2030,hectares per day,moving four-year average,…,settlement area (built on),,,,
 1996,hectares per day,moving four-year average,,,baden-wuerttemberg,code08,,10.0
 1997,hectares per day,moving four-year average,,,baden-wuerttemberg,code08,,
@@ -148,6 +152,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,baden-wuerttemberg,code08,,5.0
 2023,hectares per day,moving four-year average,|,,baden-wuerttemberg,code08,,5.0
 2024,hectares per day,moving four-year average,,,baden-wuerttemberg,code08,,7.0
+2025,hectares per day,moving four-year average,…,,baden-wuerttemberg,code08,,
 2030,hectares per day,moving four-year average,…,,baden-wuerttemberg,code08,,
 1996,hectares per day,moving four-year average,,,bavaria,code09,,27.0
 1997,hectares per day,moving four-year average,,,bavaria,code09,,
@@ -178,6 +183,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,bavaria,code09,,11.0
 2023,hectares per day,moving four-year average,|,,bavaria,code09,,12.0
 2024,hectares per day,moving four-year average,,,bavaria,code09,,11.0
+2025,hectares per day,moving four-year average,…,,bavaria,code09,,
 2030,hectares per day,moving four-year average,…,,bavaria,code09,,
 1996,hectares per day,moving four-year average,,,berlin,code11,,-1.0
 1997,hectares per day,moving four-year average,,,berlin,code11,,
@@ -208,6 +214,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,-,,berlin,code11,,0.0
 2023,hectares per day,moving four-year average,-,,berlin,code11,,0.0
 2024,hectares per day,moving four-year average,-,,berlin,code11,,0.0
+2025,hectares per day,moving four-year average,…,,berlin,code11,,
 2030,hectares per day,moving four-year average,…,,berlin,code11,,
 1996,hectares per day,moving four-year average,,,brandenburg,code12,,7.0
 1997,hectares per day,moving four-year average,,,brandenburg,code12,,
@@ -238,6 +245,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,brandenburg,code12,,5.0
 2023,hectares per day,moving four-year average,|,,brandenburg,code12,,7.0
 2024,hectares per day,moving four-year average,,,brandenburg,code12,,7.0
+2025,hectares per day,moving four-year average,…,,brandenburg,code12,,
 2030,hectares per day,moving four-year average,…,,brandenburg,code12,,
 1996,hectares per day,moving four-year average,,,bremen,code04,,0.0
 1997,hectares per day,moving four-year average,,,bremen,code04,,
@@ -268,6 +276,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,0,,bremen,code04,,0.0
 2023,hectares per day,moving four-year average,0,,bremen,code04,,0.0
 2024,hectares per day,moving four-year average,0,,bremen,code04,,0.0
+2025,hectares per day,moving four-year average,…,,bremen,code04,,
 2030,hectares per day,moving four-year average,…,,bremen,code04,,
 1996,hectares per day,moving four-year average,,,hamburg,code02,,0.0
 1997,hectares per day,moving four-year average,,,hamburg,code02,,
@@ -298,6 +307,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,0,,hamburg,code02,,0.0
 2023,hectares per day,moving four-year average,0,,hamburg,code02,,0.0
 2024,hectares per day,moving four-year average,0,,hamburg,code02,,0.0
+2025,hectares per day,moving four-year average,…,,hamburg,code02,,
 2030,hectares per day,moving four-year average,…,,hamburg,code02,,
 1996,hectares per day,moving four-year average,,,hesse,code06,,5.0
 1997,hectares per day,moving four-year average,,,hesse,code06,,
@@ -328,6 +338,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,x,,hesse,code06,,
 2023,hectares per day,moving four-year average,x,,hesse,code06,,
 2024,hectares per day,moving four-year average,0,,hesse,code06,,0.0
+2025,hectares per day,moving four-year average,…,,hesse,code06,,
 2030,hectares per day,moving four-year average,…,,hesse,code06,,
 1996,hectares per day,moving four-year average,,,mecklenburg western pomerania,code13,,5.0
 1997,hectares per day,moving four-year average,,,mecklenburg western pomerania,code13,,
@@ -358,6 +369,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,mecklenburg western pomerania,code13,,1.0
 2023,hectares per day,moving four-year average,|,,mecklenburg western pomerania,code13,,1.0
 2024,hectares per day,moving four-year average,,,mecklenburg western pomerania,code13,,1.0
+2025,hectares per day,moving four-year average,…,,mecklenburg western pomerania,code13,,
 2030,hectares per day,moving four-year average,…,,mecklenburg western pomerania,code13,,
 1996,hectares per day,moving four-year average,,,lower saxony,code03,,17.0
 1997,hectares per day,moving four-year average,,,lower saxony,code03,,
@@ -388,6 +400,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,lower saxony,code03,,6.0
 2023,hectares per day,moving four-year average,|,,lower saxony,code03,,6.0
 2024,hectares per day,moving four-year average,,,lower saxony,code03,,5.0
+2025,hectares per day,moving four-year average,…,,lower saxony,code03,,
 2030,hectares per day,moving four-year average,…,,lower saxony,code03,,
 1996,hectares per day,moving four-year average,,,north rhine-westphalia,code05,,16.0
 1997,hectares per day,moving four-year average,,,north rhine-westphalia,code05,,
@@ -418,6 +431,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,north rhine-westphalia,code05,,6.0
 2023,hectares per day,moving four-year average,,,north rhine-westphalia,code05,,7.0
 2024,hectares per day,moving four-year average,…,,north rhine-westphalia,code05,,
+2025,hectares per day,moving four-year average,…,,north rhine-westphalia,code05,,
 2030,hectares per day,moving four-year average,…,,north rhine-westphalia,code05,,
 1996,hectares per day,moving four-year average,,,rhineland palatinate,code07,,5.0
 1997,hectares per day,moving four-year average,,,rhineland palatinate,code07,,
@@ -448,6 +462,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,rhineland palatinate,code07,,6.0
 2023,hectares per day,moving four-year average,|,,rhineland palatinate,code07,,8.0
 2024,hectares per day,moving four-year average,,,rhineland palatinate,code07,,9.0
+2025,hectares per day,moving four-year average,…,,rhineland palatinate,code07,,
 2030,hectares per day,moving four-year average,…,,rhineland palatinate,code07,,
 1996,hectares per day,moving four-year average,,,saarland,code10,,1.0
 1997,hectares per day,moving four-year average,,,saarland,code10,,
@@ -478,6 +493,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,saarland,code10,,1.0
 2023,hectares per day,moving four-year average,0,,saarland,code10,,0.0
 2024,hectares per day,moving four-year average,0,,saarland,code10,,0.0
+2025,hectares per day,moving four-year average,…,,saarland,code10,,
 2030,hectares per day,moving four-year average,…,,saarland,code10,,
 1996,hectares per day,moving four-year average,,,saxony,code14,,9.0
 1997,hectares per day,moving four-year average,,,saxony,code14,,
@@ -508,6 +524,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,saxony,code14,,5.0
 2023,hectares per day,moving four-year average,|,,saxony,code14,,5.0
 2024,hectares per day,moving four-year average,,,saxony,code14,,4.0
+2025,hectares per day,moving four-year average,…,,saxony,code14,,
 2030,hectares per day,moving four-year average,…,,saxony,code14,,
 1996,hectares per day,moving four-year average,,,saxony-anhalt,code15,,9.0
 1997,hectares per day,moving four-year average,,,saxony-anhalt,code15,,
@@ -538,6 +555,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,saxony-anhalt,code15,,1.0
 2023,hectares per day,moving four-year average,|,,saxony-anhalt,code15,,1.0
 2024,hectares per day,moving four-year average,,,saxony-anhalt,code15,,1.0
+2025,hectares per day,moving four-year average,…,,saxony-anhalt,code15,,
 2030,hectares per day,moving four-year average,…,,saxony-anhalt,code15,,
 1996,hectares per day,moving four-year average,,,schleswig-holstein,code01,,3.0
 1997,hectares per day,moving four-year average,,,schleswig-holstein,code01,,
@@ -568,6 +586,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,schleswig-holstein,code01,,4.0
 2023,hectares per day,moving four-year average,|,,schleswig-holstein,code01,,4.0
 2024,hectares per day,moving four-year average,,,schleswig-holstein,code01,,3.0
+2025,hectares per day,moving four-year average,…,,schleswig-holstein,code01,,
 2030,hectares per day,moving four-year average,…,,schleswig-holstein,code01,,
 1996,hectares per day,moving four-year average,,,thuringia,code16,,6.0
 1997,hectares per day,moving four-year average,,,thuringia,code16,,
@@ -598,6 +617,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,moving four-year average,,,thuringia,code16,,1.0
 2023,hectares per day,moving four-year average,|,,thuringia,code16,,1.0
 2024,hectares per day,moving four-year average,,,thuringia,code16,,1.0
+2025,hectares per day,moving four-year average,…,,thuringia,code16,,
 2030,hectares per day,moving four-year average,…,,thuringia,code16,,
 1996,hectares per day,calculated annual values,,,,,,120.0
 1997,hectares per day,calculated annual values,,,,,,124.0
@@ -628,6 +648,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,r,,,,,45.0
 2023,hectares per day,calculated annual values,|,,,,,53.0
 2024,hectares per day,calculated annual values,,,,,,50.0
+2025,hectares per day,calculated annual values,,,,,,37.0
 2030,hectares per day,calculated annual values,…,,,,,
 1996,hectares per day,calculated annual values,,transport area,,,,24.0
 1997,hectares per day,calculated annual values,,transport area,,,,21.0
@@ -658,6 +679,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,r,transport area,,,,-4.0
 2023,hectares per day,calculated annual values,|,transport area,,,,2.0
 2024,hectares per day,calculated annual values,,transport area,,,,-1.0
+2025,hectares per day,calculated annual values,,transport area,,,,-2.0
 2030,hectares per day,calculated annual values,…,transport area,,,,
 1996,hectares per day,calculated annual values,,"recreation area, cemetery",,,,9.0
 1997,hectares per day,calculated annual values,,"recreation area, cemetery",,,,20.0
@@ -688,6 +710,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,r,"recreation area, cemetery",,,,12.0
 2023,hectares per day,calculated annual values,|,"recreation area, cemetery",,,,17.0
 2024,hectares per day,calculated annual values,,"recreation area, cemetery",,,,17.0
+2025,hectares per day,calculated annual values,,"recreation area, cemetery",,,,-4.0
 2030,hectares per day,calculated annual values,…,"recreation area, cemetery",,,,
 1996,hectares per day,calculated annual values,,settlement area (built on),,,,87.0
 1997,hectares per day,calculated annual values,,settlement area (built on),,,,83.0
@@ -718,6 +741,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,r,settlement area (built on),,,,37.0
 2023,hectares per day,calculated annual values,|,settlement area (built on),,,,34.0
 2024,hectares per day,calculated annual values,,settlement area (built on),,,,34.0
+2025,hectares per day,calculated annual values,,settlement area (built on),,,,43.0
 2030,hectares per day,calculated annual values,…,settlement area (built on),,,,
 1996,hectares per day,calculated annual values,,,baden-wuerttemberg,code08,,
 1997,hectares per day,calculated annual values,,,baden-wuerttemberg,code08,,
@@ -748,6 +772,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,baden-wuerttemberg,code08,,5.0
 2023,hectares per day,calculated annual values,|,,baden-wuerttemberg,code08,,5.0
 2024,hectares per day,calculated annual values,,,baden-wuerttemberg,code08,,13.0
+2025,hectares per day,calculated annual values,…,,baden-wuerttemberg,code08,,
 2030,hectares per day,calculated annual values,…,,baden-wuerttemberg,code08,,
 1996,hectares per day,calculated annual values,,,bavaria,code09,,
 1997,hectares per day,calculated annual values,,,bavaria,code09,,
@@ -778,6 +803,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,bavaria,code09,,12.0
 2023,hectares per day,calculated annual values,|,,bavaria,code09,,12.0
 2024,hectares per day,calculated annual values,,,bavaria,code09,,10.0
+2025,hectares per day,calculated annual values,…,,bavaria,code09,,
 2030,hectares per day,calculated annual values,…,,bavaria,code09,,
 1996,hectares per day,calculated annual values,,,berlin,code11,,
 1997,hectares per day,calculated annual values,,,berlin,code11,,
@@ -808,6 +834,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,-,,berlin,code11,,0.0
 2023,hectares per day,calculated annual values,-,,berlin,code11,,0.0
 2024,hectares per day,calculated annual values,-,,berlin,code11,,0.0
+2025,hectares per day,calculated annual values,…,,berlin,code11,,
 2030,hectares per day,calculated annual values,…,,berlin,code11,,
 1996,hectares per day,calculated annual values,,,brandenburg,code12,,
 1997,hectares per day,calculated annual values,,,brandenburg,code12,,
@@ -838,6 +865,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,brandenburg,code12,,6.0
 2023,hectares per day,calculated annual values,|,,brandenburg,code12,,8.0
 2024,hectares per day,calculated annual values,,,brandenburg,code12,,7.0
+2025,hectares per day,calculated annual values,…,,brandenburg,code12,,
 2030,hectares per day,calculated annual values,…,,brandenburg,code12,,
 1996,hectares per day,calculated annual values,,,bremen,code04,,
 1997,hectares per day,calculated annual values,,,bremen,code04,,
@@ -868,6 +896,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,0,,bremen,code04,,0.0
 2023,hectares per day,calculated annual values,0,,bremen,code04,,0.0
 2024,hectares per day,calculated annual values,0,,bremen,code04,,0.0
+2025,hectares per day,calculated annual values,…,,bremen,code04,,
 2030,hectares per day,calculated annual values,…,,bremen,code04,,
 1996,hectares per day,calculated annual values,,,hamburg,code02,,
 1997,hectares per day,calculated annual values,,,hamburg,code02,,
@@ -898,6 +927,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,r,,hamburg,code02,,-1.0
 2023,hectares per day,calculated annual values,0,,hamburg,code02,,0.0
 2024,hectares per day,calculated annual values,0,,hamburg,code02,,0.0
+2025,hectares per day,calculated annual values,…,,hamburg,code02,,
 2030,hectares per day,calculated annual values,…,,hamburg,code02,,
 1996,hectares per day,calculated annual values,,,hesse,code06,,
 1997,hectares per day,calculated annual values,,,hesse,code06,,
@@ -928,6 +958,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,x,,hesse,code06,,
 2023,hectares per day,calculated annual values,0,,hesse,code06,,0.0
 2024,hectares per day,calculated annual values,,,hesse,code06,,1.0
+2025,hectares per day,calculated annual values,…,,hesse,code06,,
 2030,hectares per day,calculated annual values,…,,hesse,code06,,
 1996,hectares per day,calculated annual values,,,mecklenburg western pomerania,code13,,
 1997,hectares per day,calculated annual values,,,mecklenburg western pomerania,code13,,
@@ -958,6 +989,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,mecklenburg western pomerania,code13,,1.0
 2023,hectares per day,calculated annual values,|,,mecklenburg western pomerania,code13,,1.0
 2024,hectares per day,calculated annual values,,,mecklenburg western pomerania,code13,,1.0
+2025,hectares per day,calculated annual values,…,,mecklenburg western pomerania,code13,,
 2030,hectares per day,calculated annual values,…,,mecklenburg western pomerania,code13,,
 1996,hectares per day,calculated annual values,,,lower saxony,code03,,
 1997,hectares per day,calculated annual values,,,lower saxony,code03,,
@@ -988,6 +1020,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,lower saxony,code03,,5.0
 2023,hectares per day,calculated annual values,|,,lower saxony,code03,,5.0
 2024,hectares per day,calculated annual values,,,lower saxony,code03,,3.0
+2025,hectares per day,calculated annual values,…,,lower saxony,code03,,
 2030,hectares per day,calculated annual values,…,,lower saxony,code03,,
 1996,hectares per day,calculated annual values,,,north rhine-westphalia,code05,,
 1997,hectares per day,calculated annual values,,,north rhine-westphalia,code05,,
@@ -1018,6 +1051,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,north rhine-westphalia,code05,,6.0
 2023,hectares per day,calculated annual values,x,,north rhine-westphalia,code05,,
 2024,hectares per day,calculated annual values,…,,north rhine-westphalia,code05,,
+2025,hectares per day,calculated annual values,…,,north rhine-westphalia,code05,,
 2030,hectares per day,calculated annual values,…,,north rhine-westphalia,code05,,
 1996,hectares per day,calculated annual values,,,rhineland palatinate,code07,,
 1997,hectares per day,calculated annual values,,,rhineland palatinate,code07,,
@@ -1048,6 +1082,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,rhineland palatinate,code07,,7.0
 2023,hectares per day,calculated annual values,|,,rhineland palatinate,code07,,11.0
 2024,hectares per day,calculated annual values,,,rhineland palatinate,code07,,8.0
+2025,hectares per day,calculated annual values,…,,rhineland palatinate,code07,,
 2030,hectares per day,calculated annual values,…,,rhineland palatinate,code07,,
 1996,hectares per day,calculated annual values,,,saarland,code10,,
 1997,hectares per day,calculated annual values,,,saarland,code10,,
@@ -1078,6 +1113,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,saarland,code10,,1.0
 2023,hectares per day,calculated annual values,0,,saarland,code10,,0.0
 2024,hectares per day,calculated annual values,0,,saarland,code10,,0.0
+2025,hectares per day,calculated annual values,…,,saarland,code10,,
 2030,hectares per day,calculated annual values,…,,saarland,code10,,
 1996,hectares per day,calculated annual values,,,saxony,code14,,
 1997,hectares per day,calculated annual values,,,saxony,code14,,
@@ -1108,6 +1144,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,saxony,code14,,5.0
 2023,hectares per day,calculated annual values,|,,saxony,code14,,3.0
 2024,hectares per day,calculated annual values,,,saxony,code14,,4.0
+2025,hectares per day,calculated annual values,…,,saxony,code14,,
 2030,hectares per day,calculated annual values,…,,saxony,code14,,
 1996,hectares per day,calculated annual values,,,saxony-anhalt,code15,,
 1997,hectares per day,calculated annual values,,,saxony-anhalt,code15,,
@@ -1138,6 +1175,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,saxony-anhalt,code15,,2.0
 2023,hectares per day,calculated annual values,|,,saxony-anhalt,code15,,3.0
 2024,hectares per day,calculated annual values,0,,saxony-anhalt,code15,,0.0
+2025,hectares per day,calculated annual values,…,,saxony-anhalt,code15,,
 2030,hectares per day,calculated annual values,…,,saxony-anhalt,code15,,
 1996,hectares per day,calculated annual values,,,schleswig-holstein,code01,,
 1997,hectares per day,calculated annual values,,,schleswig-holstein,code01,,
@@ -1168,6 +1206,7 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,,,schleswig-holstein,code01,,3.0
 2023,hectares per day,calculated annual values,|,,schleswig-holstein,code01,,2.0
 2024,hectares per day,calculated annual values,,,schleswig-holstein,code01,,3.0
+2025,hectares per day,calculated annual values,…,,schleswig-holstein,code01,,
 2030,hectares per day,calculated annual values,…,,schleswig-holstein,code01,,
 1996,hectares per day,calculated annual values,,,thuringia,code16,,
 1997,hectares per day,calculated annual values,,,thuringia,code16,,
@@ -1198,4 +1237,5 @@ Year,Units,time series,COMMENT_OBS_0,type of area,länder,GeoCode,COMMENT_OBS_1,
 2022,hectares per day,calculated annual values,0,,thuringia,code16,,0.0
 2023,hectares per day,calculated annual values,,,thuringia,code16,,2.0
 2024,hectares per day,calculated annual values,,,thuringia,code16,,1.0
+2025,hectares per day,calculated annual values,…,,thuringia,code16,,
 2030,hectares per day,calculated annual values,…,,thuringia,code16,,
