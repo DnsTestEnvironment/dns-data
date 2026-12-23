@@ -20,9 +20,9 @@ Year,Units,Zeitreihe,COMMENT_OBS_0,Value
 2020,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,0.984
 2021,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,1.041
 2022,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,1.148
-2023,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,1.022
-2024,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,1.171
-2025,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,p,1.187
+2023,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,r,1.062
+2024,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,r,1.208
+2025,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,,1.226
 2030,Prozent,<u>Zeitreihe des Indikators:</u> Einfuhren,…,
 2002,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,0.356
 2003,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,0.486
@@ -45,7 +45,7 @@ Year,Units,Zeitreihe,COMMENT_OBS_0,Value
 2020,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,0.921
 2021,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,0.92
 2022,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,1.023
-2023,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,0.916
-2024,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,1.052
-2025,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,p,1.086
+2023,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,r,0.958
+2024,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,r,1.09
+2025,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,,1.126
 2030,Prozent,<u>Zusätzliche Zeitreihe:</u> Einfuhren von weiterverarbeiteten Produkten,…,

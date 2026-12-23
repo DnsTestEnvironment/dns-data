@@ -20,9 +20,9 @@ Year,Units,Time series,COMMENT_OBS_0,Value
 2020,Percentage,<u>Time series of the indicator:</u> Imports,,0.984
 2021,Percentage,<u>Time series of the indicator:</u> Imports,,1.041
 2022,Percentage,<u>Time series of the indicator:</u> Imports,,1.148
-2023,Percentage,<u>Time series of the indicator:</u> Imports,,1.022
-2024,Percentage,<u>Time series of the indicator:</u> Imports,,1.171
-2025,Percentage,<u>Time series of the indicator:</u> Imports,p,1.187
+2023,Percentage,<u>Time series of the indicator:</u> Imports,r,1.062
+2024,Percentage,<u>Time series of the indicator:</u> Imports,r,1.208
+2025,Percentage,<u>Time series of the indicator:</u> Imports,,1.226
 2030,Percentage,<u>Time series of the indicator:</u> Imports,…,
 2002,Percentage,<u>Additional time series:</u> Imports of processed products,,0.356
 2003,Percentage,<u>Additional time series:</u> Imports of processed products,,0.486
@@ -45,7 +45,7 @@ Year,Units,Time series,COMMENT_OBS_0,Value
 2020,Percentage,<u>Additional time series:</u> Imports of processed products,,0.921
 2021,Percentage,<u>Additional time series:</u> Imports of processed products,,0.92
 2022,Percentage,<u>Additional time series:</u> Imports of processed products,,1.023
-2023,Percentage,<u>Additional time series:</u> Imports of processed products,,0.916
-2024,Percentage,<u>Additional time series:</u> Imports of processed products,,1.052
-2025,Percentage,<u>Additional time series:</u> Imports of processed products,p,1.086
+2023,Percentage,<u>Additional time series:</u> Imports of processed products,r,0.958
+2024,Percentage,<u>Additional time series:</u> Imports of processed products,r,1.09
+2025,Percentage,<u>Additional time series:</u> Imports of processed products,,1.126
 2030,Percentage,<u>Additional time series:</u> Imports of processed products,…,
